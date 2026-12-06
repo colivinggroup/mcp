@@ -1,0 +1,22 @@
+# Coliving
+
+> Hosted Model Context Protocol service for finding furnished monthly accommodation in shared homes and coliving communities.
+
+Public discovery is anonymous and read-only. Account and booking tools require OAuth. Connect to https://mcp.coliving.com/mcp using Streamable HTTP. This repository contains public documentation only.
+
+## Documentation
+
+- [MCP documentation](https://mcp.coliving.com/docs): Connection and protocol details.
+- [Tool reference](https://mcp.coliving.com/tools): Supported tools and contracts.
+- [Examples](https://mcp.coliving.com/examples): Usage examples.
+- [Client setup](https://github.com/colivinggroup/mcp/blob/main/CLIENTS.md): Assistant-specific configuration.
+- [Agent guidance](https://github.com/colivinggroup/mcp/blob/main/AGENTS.md): Search, authorization and booking safeguards.
+- [Registry manifest](https://github.com/colivinggroup/mcp/blob/main/server.json): Official server identity and endpoint.
+- [Canonical LLM discovery](https://mcp.coliving.com/llms.txt): Hosted discovery information.
+
+## Optional
+
+- [ChatGPT guide](https://mcp.coliving.com/guides/chatgpt)
+- [Claude guide](https://mcp.coliving.com/guides/claude)
+- [Codex guide](https://mcp.coliving.com/guides/codex)
+- [VS Code guide](https://mcp.coliving.com/guides/vscode)
