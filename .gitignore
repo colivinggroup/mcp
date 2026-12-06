@@ -1,0 +1,5 @@
+# Allow only reviewed public documentation files
+*
+!README.md
+!server.json
+!.gitignore
