@@ -1,6 +1,6 @@
 # Coliving MCP Server
 
-Find furnished private and shared rooms in coliving communities for stays of a month or longer, directly from GitHub Copilot in VS Code and other compatible AI assistants.
+Find furnished private and shared rooms in coliving communities for stays of a month or longer, directly from AI assistants including ChatGPT, Claude, Codex, GitHub Copilot in VS Code, and other compatible MCP clients.
 
 ## What you can do
 
@@ -11,6 +11,20 @@ Find furnished private and shared rooms in coliving communities for stays of a m
 - With authorization, prepare and submit approved booking requests, follow their progress, or manage your own host listings.
 
 Public discovery and help tools are anonymous and read-only. No Coliving account or API key is required.
+
+## Connect your AI assistant
+
+| Assistant | Connection |
+|---|---|
+| ChatGPT | [Plugin installation](https://mcp.coliving.com/guides/chatgpt) |
+| Claude | [Remote connector](https://mcp.coliving.com/guides/claude) |
+| Codex | [Plugin or CLI](https://mcp.coliving.com/guides/codex) |
+| GitHub Copilot / VS Code | [One-click or manual setup](https://mcp.coliving.com/guides/vscode) |
+| Gemini CLI, OpenCode and other MCP clients | [Client configuration examples](CLIENTS.md) |
+
+All connections use the same hosted endpoint. Client compatibility does not imply directory approval or verified support for every OAuth operation.
+
+For automated discovery, see [llms.txt](llms.txt), [agent guidance](AGENTS.md) and the [registry manifest](server.json).
 
 ## Install in GitHub Copilot / VS Code
 
